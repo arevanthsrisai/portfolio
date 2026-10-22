@@ -15,7 +15,7 @@ export const identity = {
   github: "https://github.com/arevanthsrisai",
   email: "a.revanthsrisai@gmail.com",
   discord: "ak_revanth",
-  linkedin: "https://www.linkedin.com/in/revanth-sri-sai-avirneni-a9a103382/",
+  linkedin: "https://www.linkedin.com/in/arevanthsrisai/",
   youtube: "https://www.youtube.com/@ak_revanth",
   bio: [
     "Computer Science undergrad crafting games, apps, and digital experiences.",
