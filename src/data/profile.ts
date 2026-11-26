@@ -51,9 +51,9 @@ export const socials: Social[] = [
   {
     id: "discord",
     label: "Discord",
-    href: "",
+    href: "https://discord.com/users/578764854672883713",
     display: identity.discord,
-    copyable: true,
+    copyable: false,
   },
   {
     id: "github",
@@ -266,8 +266,8 @@ export const achievements: Achievement[] = [
     imgPos: "object-center",
   },
   {
-    title: "ReLU Club Activator",
-    detail: "Active member participating in Technical sessions and peer learning",
+    title: "ReLU Club Chief Technical Officer",
+    detail: "Active core member participating in Technical sessions and peer learning",
     accent: "amber",
     icon: "cap",
     image: "/assets/relu_group.jpg",
@@ -288,7 +288,7 @@ export type Testimonial = {
 export const testimonials: Testimonial[] = [
   {
     quote: "Revanth ships like someone three semesters ahead of his syllabus.",
-    role: "ReLU Club coordinator",
+    role: "ReLU Club CTO",
     context: "Technical sessions",
     image: "/assets/relu_gang.jpg",
     secondaryImage: "/assets/explain.jpg",
